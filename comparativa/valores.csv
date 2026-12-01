@@ -1286,6 +1286,49 @@ solvermedia,web_ia,Web del taller diseñada y escrita con IA,Solo en Artemek,No 
 solvermedia,ausencias,"Penalización por no presentarse, también si paga en efectivo",Solo en Artemek,No consta,https://solvermedia.com/,2026-11-25
 solvermedia,estancia,Gastos de estancia configurables,Solo en Artemek,No consta,https://solvermedia.com/,2026-11-25
 solvermedia,huecos,"Adelanta citas cuando se libera un hueco, por WhatsApp o llamada",Solo en Artemek,No consta,https://solvermedia.com/,2026-11-25
+gestion-de-taller,precio,Precio al mes,Precio y condiciones,No publica precio mensual; solo suscripción anual de 199 € en total,https://gestiondetaller.es/precios/,2026-12-01
+gestion-de-taller,iva,IVA en el precio,Precio y condiciones,La factura de la suscripción se emite sin añadir IVA,https://gestiondetaller.es/precios/,2026-12-01
+gestion-de-taller,anual,Pago anual,Precio y condiciones,"Suscripción anual: 199 € en total, con 99 días gratis",https://gestiondetaller.es/precios/,2026-12-01
+gestion-de-taller,permanencia,Permanencia,Precio y condiciones,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,alta,Cuota de alta o implantación,Precio y condiciones,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,usuarios,Usuarios,Precio y condiciones,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,consumo,WhatsApp y llamadas: coste por uso,Precio y condiciones,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,verifactu,Verifactu,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,facturae,Factura electrónica (Facturae),Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,whatsapp_ia,WhatsApp con IA para clientes,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,telefono_ia,Teléfono con IA,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,presupuestos_ia,Presupuestos con IA,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,proveedores,Precios de proveedor en vivo y pedidos,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,citas_online,Citas online,Qué incluye,No incluye agenda de citas online para clientes; la planificación es interna,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,web,Web del taller,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,fichaje,Control horario,Qué incluye,Registro de jornada por mecánico con tarjeta en el taller,https://gestiondetaller.es/funciones/,2026-12-01
+gestion-de-taller,migracion,Migración desde otro programa,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,ia,Dónde usa IA,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,validador,"Cada respuesta de la IA, revisada antes de enviarla",Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,escalado,Avisa al taller cuando no sabe y aprende la respuesta,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,memoria,Memoria de cada cliente,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,media,"Entiende notas de voz, fotos y documentos del cliente",Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,seguimiento,Seguimiento de presupuestos por WhatsApp,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,resenas,Reseñas de Google: pedirlas y contestarlas con IA,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,voz_idiomas,Teléfono con IA en varios idiomas y con la voz que elijas,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,traspaso,Pasa la llamada a una persona con un resumen hablado,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,tablero,Pantalla del taller con el trabajo del día,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,cortesia,Coches de cortesía en la agenda,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,senal,Señal para confirmar la cita,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,pago_enlace,Cobro por enlace de pago,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,sepa,Remesas SEPA,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,tiempos,Tiempos de mano de obra por vehículo en el presupuesto,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,itv,Aviso de ITV por WhatsApp,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,multicentro,Varios talleres en una sola cuenta,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,resguardo,Resguardo de depósito firmado,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,resena_factura,Pide la reseña de Google al facturar,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,plantillas,Plantillas de factura y presupuesto diseñadas por el taller,Qué incluye,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,studio,Estudio de vídeo e imagen con IA (ArtemekStudio),Solo en Artemek,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,redes,Redes sociales escritas y publicadas con IA,Solo en Artemek,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,web_ia,Web del taller diseñada y escrita con IA,Solo en Artemek,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,ausencias,"Penalización por no presentarse, también si paga en efectivo",Solo en Artemek,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,estancia,Gastos de estancia configurables,Solo en Artemek,No consta,https://gestiondetaller.es/,2026-12-01
+gestion-de-taller,huecos,"Adelanta citas cuando se libera un hueco, por WhatsApp o llamada",Solo en Artemek,No consta,https://gestiondetaller.es/,2026-12-01
 treyder,precio,Precio al mes,Precio y condiciones,"Versión gratuita para siempre; versión de pago por suscripción, sin precios publicados en las páginas",https://www.treyder.com/suscribirse/,2026-11-25
 treyder,iva,IVA en el precio,Precio y condiciones,No consta,https://treyder.com/,2026-11-25
 treyder,anual,Pago anual,Precio y condiciones,No consta,https://treyder.com/,2026-11-25
