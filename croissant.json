@@ -50,15 +50,15 @@
   "description": "Precios de taller, estudios, reclamaciones y programas de taller en España",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "url": "https://www.artemek.com",
-  "version": "2026.12.01",
-  "datePublished": "2026-12-01",
+  "version": "2026.12.02",
+  "datePublished": "2026-12-02",
   "inLanguage": "es",
   "creator": {
     "@type": "sc:Organization",
     "name": "Artemek",
     "url": "https://www.artemek.com"
   },
-  "citeAs": "Artemek, «Datos abiertos de Artemek», versión 2026.12.01 (2026-12-01). https://www.artemek.com",
+  "citeAs": "Artemek, «Datos abiertos de Artemek», versión 2026.12.02 (2026-12-02). https://www.artemek.com",
   "distribution": [
     {
       "@type": "cr:FileObject",
@@ -138,7 +138,7 @@
       "name": "comparativa/programas.csv",
       "contentUrl": "comparativa/programas.csv",
       "encodingFormat": "text/csv",
-      "sha256": "1d5d2cbcc33d77f73d53511a7ce9a569bd2c5a968d3aab51f65113c60cb1348f"
+      "sha256": "4fc0a93b0245d6298ca2efd0ab248573eea0d6a26aa613977de5e1cf5fa474e2"
     },
     {
       "@type": "cr:FileObject",
@@ -146,7 +146,7 @@
       "name": "comparativa/valores.csv",
       "contentUrl": "comparativa/valores.csv",
       "encodingFormat": "text/csv",
-      "sha256": "242eef2a329df4d53b2ca5899241446cc152a681fa74d7d1509c7db1db4dc1da"
+      "sha256": "1d19e37b0bc137a5e53a630da9af4ba30cb09b85733557647b676e5573d1e033"
     }
   ],
   "recordSet": [

@@ -1,5 +1,10 @@
 # Cambios
 
+## 2026.12.02 · 2026-12-02
+
+- Cambiado `comparativa/programas.csv` (46 → 49 filas).
+- Cambiado `comparativa/valores.csv` (1975 → 2104 filas).
+
 ## 2026.12.01 · 2026-12-01
 
 - Cambiado `comparativa/programas.csv` (45 → 46 filas).

@@ -3,8 +3,8 @@
   "name": "artemek-datos-abiertos",
   "title": "Datos abiertos de Artemek",
   "description": "Precios de taller, estudios, reclamaciones y programas de taller en España",
-  "version": "2026.12.01",
-  "created": "2026-12-01",
+  "version": "2026.12.02",
+  "created": "2026-12-02",
   "homepage": "https://www.artemek.com",
   "licenses": [
     {
@@ -523,8 +523,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 3795,
-      "hash": "sha256:1d5d2cbcc33d77f73d53511a7ce9a569bd2c5a968d3aab51f65113c60cb1348f",
+      "bytes": 4081,
+      "hash": "sha256:4fc0a93b0245d6298ca2efd0ab248573eea0d6a26aa613977de5e1cf5fa474e2",
       "sources": [
         {
           "title": "artemek.com",
@@ -569,8 +569,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 259163,
-      "hash": "sha256:242eef2a329df4d53b2ca5899241446cc152a681fa74d7d1509c7db1db4dc1da",
+      "bytes": 275540,
+      "hash": "sha256:1d19e37b0bc137a5e53a630da9af4ba30cb09b85733557647b676e5573d1e033",
       "sources": [
         {
           "title": "artemek.com",
